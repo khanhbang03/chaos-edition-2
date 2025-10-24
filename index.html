@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Infinite Metro Chaos — All-in-One</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="uiTop">
+    <div id="hud">
+      <div class="card">Score: <span id="score">0</span></div>
+      <div class="card">Money: $<span id="money">0</span></div>
+      <div class="card">Bananas: <span id="bananas">0</span></div>
+      <div class="card">Power: <span id="powerLabel">None</span></div>
+    </div>
+    <div id="help" class="card">
+      Controls: Ronaldo(←→ / Space / Z) • Messi(WASD / F / X) • Mbappé(IJKL / O / C) • Einstein(TFGH / R / V)
+    </div>
+  </div>
+
+  <div id="world">
+    <canvas id="gameCanvas"></canvas>
+    <aside id="leaderboard">
+      <h2>🏆 Chaos Leaderboard</h2>
+      <ul id="leaderboard-list"></ul>
+      <div class="lb-controls">
+        <button id="resetLB">Reset</button>
+        <button id="exportLB">Export</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- scripts: leaderboard first (so game can call addScore) -->
+  <script src="leaderboard.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
